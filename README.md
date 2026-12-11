@@ -35,7 +35,7 @@ Add the following dependency in your pom.xml file:
 
 Versions 1.4.0 and 1.5.0 are available from Maven Central and do not require the repository above.
 
-For SNAPSHOT versions see [here](https://maven.flowingcode.com/snapshots/).
+SNAPSHOT versions are published to [GitHub Packages](https://github.com/FlowingCode/testbench-rpc/packages) (`https://maven.pkg.github.com/FlowingCode/testbench-rpc`), which requires authenticating with a GitHub token that has the `read:packages` scope.
 
 ## Building and running demo
 
